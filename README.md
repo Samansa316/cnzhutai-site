@@ -47,21 +47,27 @@ python3 -m http.server 8000
 
 已选用 **FormSubmit.co**：免费、无需注册账号、无提交条数上限，留言直接进你的邮箱。
 
-### 一次性配置（只需做一次）
+### 当前状态：已配置并用别名隐藏邮箱
 
-1. 打开 `inquiry.html`，找到表单第一行的 `action`：
-   ```
-   action="https://formsubmit.co/YOUR_EMAIL@example.com"
-   ```
-   把 `YOUR_EMAIL@example.com` 换成你的**真实收件邮箱**，例如
-   `action="https://formsubmit.co/sales@cnzhutai.com"`。
-2. 保存并把这个文件上传到仓库（覆盖旧的 `inquiry.html`）。
-3. **激活**：用浏览器打开 `https://www.cnzhutai.com/inquiry.html`，填一条测试询盘提交。
-   - 第一次提交会触发一封确认邮件发到你的邮箱；
-   - 到邮箱点确认链接，之后所有询盘才会真的转到你邮箱；
-   - 确认前提交的测试留言，激活后会自动补发给你。
-4. 再次提交一条测试，确认邮件能收到、且浏览器跳到 `thank-you.html`。
+表单 `action` 现在指向 FormSubmit 生成的随机别名，而不是裸邮箱：
+
+```
+action="https://formsubmit.co/a9750e73d364f41ce86decd2abf07cc7"
+```
+
+这个别名转发到 `cici@cnzhutai.com`，但邮箱地址不会出现在网页源码里，避免被垃圾机器人抓取。**不要把它改回邮箱地址**。
+
+### 激活与验证（只需做一次）
+
+1. 第一次在表单页提交时，FormSubmit 会发一封确认邮件到 `cici@cnzhutai.com`。
+2. 到邮箱点邮件里的 **Activate Form** 链接，表单才算激活；激活前提交的留言会在激活后自动补发。
+3. 激活邮件里给出的随机字符串就是上面的别名，已填好，无需再动。
+4. 再提交一条测试：确认邮箱收到、浏览器跳到 `thank-you.html`。
 5. 用**手机**再走一遍完整流程（手机端导航 + 提交 + 收到邮件）。
+
+### 如果以后要换收件邮箱
+
+去 FormSubmit 官网按新邮箱重新走一次"提交 → 收确认邮件 → 点 Activate Form"，它会生成一个新的别名；把新别名填进 `inquiry.html` 的 `action` 即可。**不要直接手改别名里的字符**，那不是有效地址。
 
 ### 已经配好的行为
 
