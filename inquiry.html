@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a display stand quote | YOUR COMPANY</title>
+<meta name="description" content="Send counter width, quantity and target timing to get MOQ, lead time and a quote for custom display stands.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<div class="demo-note">Skeleton demo — sample copy, placeholder images and certificate slots. Replace all of them before going live.</div>
+<header class="site-header">
+<a class="brand" href="index.html">YOUR COMPANY</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" class="site-nav">
+<a href="products.html">Products</a>
+<a href="capability.html">Capability</a>
+<a href="certifications.html">Certifications</a>
+<a href="inquiry.html" class="cta">Request a quote</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="page-head">
+<h1>Request a quote</h1>
+<p class="lead">Keep the form short. We only ask what is needed to reply with MOQ, lead time and a quote.</p>
+</section>
+
+<section class="section">
+<form id="inquiry-form" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+<input type="hidden" name="_next" value="thank-you.html">
+<input type="hidden" name="_subject" value="New display stand inquiry">
+
+<label for="name">Name</label>
+<input id="name" name="name" type="text" required>
+
+<label for="company">Company</label>
+<input id="company" name="company" type="text" required>
+
+<label for="email">Work email</label>
+<input id="email" name="email" type="email" required>
+
+<label for="country">Country / market</label>
+<input id="country" name="country" type="text">
+
+<label for="need">What do you need? <span class="form-note">(counter width, size, use case — keep it brief)</span></label>
+<textarea id="need" name="need" required></textarea>
+
+<label for="quantity">Estimated quantity</label>
+<input id="quantity" name="quantity" type="text">
+
+<label for="message">Anything else <span class="form-note">(target timing etc.)</span></label>
+<textarea id="message" name="message"></textarea>
+
+<p class="form-note">Submitting this form sends your details to us. See <a href="privacy.html">privacy note</a>.</p>
+<p id="form-error" class="form-error" hidden></p>
+<button class="btn primary" type="submit">Send inquiry</button>
+</form>
+<p class="todo-note">表单端点未配置；替换 action 后提交才会落到你自己的邮箱，并跳转到 thank-you.html。</p>
+<p>Prefer messaging? <a href="contact.html">Contact details 待补</a></p>
+</section>
+</main>
+
+<footer class="site-footer">
+<p>YOUR COMPANY · <span class="todo">contact details 待补</span></p>
+<nav>
+<a href="shipping-returns.html">Shipping & returns</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="contact.html">Contact</a>
+</nav>
+</footer>
+</body>
+</html>

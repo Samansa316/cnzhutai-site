@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://www.cnzhutai.com/index.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/index.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/products.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/products.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/products.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/product-display-stand.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/product-display-stand.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/product-display-stand.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/capability.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/capability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/capability.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/certifications.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/certifications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/certifications.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/inquiry.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/inquiry.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/inquiry.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/shipping-returns.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/shipping-returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/shipping-returns.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/contact.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/contact.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/privacy.html"/>
+  </url>
+
+  <url>
+    <loc>https://www.cnzhutai.com/terms.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cnzhutai.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cnzhutai.com/terms.html"/>
+  </url>
+
+</urlset>
